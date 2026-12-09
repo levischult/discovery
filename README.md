@@ -10,9 +10,27 @@ If [Enterprise](https://github.com/nanograv/enterprise) is Spock, logical and el
 
 ## Requirements
 
-_Discovery_ needs a modern Python with `numpy`, `scipy`, `jax`, `pyarrow`. It will be happier running on an Nvidia GPU with CUDA-enabled JAX.
+_Discovery_ needs Python 3.12 or newer with `numpy`, `scipy`, `jax`, `pyarrow`. It will be happier running on an Nvidia GPU with CUDA-enabled JAX.
 
 _Discovery_'s subpackages (such as `discovery.flow` and the packages under `discovery.samplers`) require additional dependencies.
+
+## Installation
+
+_Discovery_ is published on PyPI as `discovery-pulsar` (it is still imported as `discovery`):
+
+```
+pip install discovery-pulsar
+```
+
+Use `pip install "discovery-pulsar[cuda]"` for CUDA-enabled JAX on Linux with an Nvidia GPU.
+
+The PyPI package does not include the example notebooks or the pulsar data they read (the `data` folder). To run the examples, or to develop _Discovery_, clone the repository and install it from there:
+
+```
+git clone https://github.com/nanograv/discovery.git
+cd discovery
+pip install -e .
+```
 
 ## Examples
 
@@ -45,7 +63,8 @@ _Discovery_ uses lightweight `Pulsar` objects saved as Arrow Feather files. To c
 ## GP basis and priors (`signals.py`)
 
 - `fourierbasis(psr, components, [T])`: returns `(f, df, F)` for a basis of interleaved sines and cosines evaluated over `psr` TOAs with frequencies `k/T`, with `k = 1, ..., components`. Again `T` defaults to the pulsar span.
-- `dmfourierbasis(psr, components, [T, fref])`: same, but rescales the basis by `(fref / psr.freqs)**2`, useful to define DMGP. Here `T` defaults to the pulsar span and `fref` to 1400.
+- `fourierbasis_dm(psr, components, [T, fref])`: same, but rescales the basis by `(fref / psr.freqs)**2` (a fixed chromatic index of 2), useful to define a DMGP. Here `T` defaults to the pulsar span and `fref` to 1400. (Formerly `dmfourierbasis`, now deprecated.)
+- `fourierbasis_chrom(psr, components, [T, fref])`: returns `(f, df, fmatfunc)` where `fmatfunc(alpha)` rescales the basis by `(fref / psr.freqs)**alpha` for a variable chromatic index `alpha`, useful to define a general chromatic GP. (Formerly `dmfourierbasis_alpha`, now deprecated.)
 
 - `getspan(psr or psrs)`: returns the TOA span of the pulsar or iterable of pulsars. Useful for `makegp_fourier` and `makegp_fourier_global`.
 
