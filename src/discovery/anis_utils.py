@@ -87,6 +87,34 @@ def hpalmgetidx(lmax, l, m):
     """
     return m * (2 * lmax + 1 - m) // 2 + l
 
+def get_sqrtspharm_param_type(lmax):
+    """
+    get order of blm parameters in amplitude and phase space for ordering the priors correctly.
+
+    Parameters
+    ----------
+    lmax : int
+        lmax (in linear spherical harmonics)
+
+    Returns
+    -------
+    partype : list
+        list of strings describing which parameter is which: 'amp0', 'amp', or 'phase'
+    
+    """
+    blmax = lmax // 2
+    partype = []
+    cnt = 0
+    for lval in range(1, blmax + 1):
+        for mval in range(lval + 1):
+            if mval == 0:
+                partype.append('amp0')
+                cnt = cnt + 1
+            else:
+                partype.append('amp')
+                partype.append('phase')
+                cnt = cnt + 2
+    return partype
 
 def pairs2matrix(M):
     # M has (npairs, N) -> return Mp with (N, npsr, npsr)

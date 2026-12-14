@@ -498,6 +498,114 @@ def get_sqrtspharm_orf(pos, lmax, nside=16):
         return orf
     return sqrtsph_orf
 
+# clms - power map - squared power map - orf
+def get_linspharm_map_basis(pos, lmax, nside=16):
+    """generate the linear spherical harmonic basis in skymaps based on etahat direction
+    
+    etahat: origin to GW source
+    khat: GW propagation direction
+    enterprise_anis_coefficients.anis_basis uses khat to form the basis.
+    to get a map for a given set of clm values, it is simply: clm @ basis
+
+    Parameters
+    ----------
+    pos : array
+        array of pulsar positions shape (Npsr, 3)
+    lmax : _type_
+        lmax for spherical harmonic basis. The number of modes will be (lmax+1)^2
+    nside : int, optional
+        healpy resolution of sky (used for making pixel power basis), by default 16
+
+    Returns
+    -------
+    R : array
+        array of shape (Npsr, Npsr, Npix)
+    basis : array
+        array of shape (Nmodes, Npix) where Nmodes = (lmax+1)^2
+        
+    """
+    npix = hp.nside2npix(nside)
+    npsrs = pos.shape[0]
+
+    # LSS get pixel power basis for pta
+    R = get_pixel_power_basis(pos, nside)
+
+    # LSS getting theta phi for entire sky (etahat direction)
+    skypix = hp.pix2ang(nside, jnp.arange(npix), nest=False)
+    gwtheta = skypix[0]
+    gwphi = skypix[1]
+
+    # LSS loop over (l, m)
+    basis = []
+    nclm = (lmax + 1)**2 
+    clm_idx = 0
+    for ll in range(0, lmax+1): # LSS lmax+1 to get lmax included
+        for mm in range(-ll, ll+1):
+            clm = np.zeros(nclm)
+            clm[clm_idx] = 1.0 
+            skymap = clm2map(clm, nside, clmswithc00=True) # LSS make skymap for idx mode
+            # LSS pulsar term is included in R already - see get_pixel_power_basis
+            basis.append(skymap)
+            clm_idx += 1 # LSS move to next spharm mode
+
+    return R, jnp.array(basis) # shape: Nmodes, Npix(hp.nside2npix(nside))
+
+def get_sqrtspharm_noCG_orf(pos, lmax, nside=16):
+    """outer function to get square root spherical harmonic orf closure without using Clebsch-Gordan coefs.
+
+    call to initialize linear spherical harmonic basis once and build basis 
+    functions, then use inner function to get orf for given clm values.
+
+    Parameters
+    ----------
+    pos : array
+        array of pulsar positions shape (Npsr, 3)
+    lmax : int
+        lmax for spherical harmonic basis. The number of modes will be (lmax+1)^2
+    nside : int, optional
+        healpy nside parameter, by default 16
+    """
+    # linsph_basis is shape: Nmodes, Npsr, Npsr
+    R, linsph_basis = get_linspharm_map_basis(pos, lmax, nside) 
+    # LSS make set that maps psr positions to indices in correlation 
+    # matrix
+
+    @jax.jit
+    def linsph_orf(pos1, pos2, clm: typing.Sequence, c00):
+        """
+        return orf for given clm values in square root spherical harmonic basis
+
+        pos1, pos2 are unused here since basis is precomputed for all psr pairs.
+        they are here just to match the function signature of other orfs.
+
+        Parameters
+        ----------
+        pos1 : float
+            pulsar 1 position (unused)
+        pos2 : float
+            pulsar 2 position (unused)
+        clm : array
+            linear spherical harmonic coefficients
+            shape will be ((lmax+1)^2)-1 
+        c00 : float, optional
+            value for c00 coefficient. usually set to sqrt(4*pi) for normalization
+        Returns
+        -------
+        orf : array
+            overlap reduction function matrix, shape (Npsr, Npsr)
+        """
+        fullclms = jnp.zeros((linsph_basis.shape[0],))
+        fullclms = fullclms.at[0].set(c00)
+        fullclms = fullclms.at[1:].set(clm)
+
+        #orf = jnp.tensordot(fullclms, linsph_basis, axes=1) # Npsr, Npsr
+        # orf = jnp.einsum('i,ijk->jk', fullclms, linsph_basis) # Npsr, Npsr
+        clmmap = jnp.einsum('i,ij->j', fullclms, linsph_basis) # Npsr, Npsr
+        clmmap2 = clmmap**2
+        orf = R @ clmmap2
+        return orf
+    return linsph_orf
+
 @jax.jit(static_argnames=['lmax'])
 def blmparams2clms(blm_params, lmax):
     """
