@@ -25,7 +25,7 @@ requires-python = ">=3.12"
 # Lower bounds: releases from roughly the last two years (SPEC 0 style).
 # CI tests both these minimums (the "lowest" job) and the latest releases.
 dependencies = [
-    "jax[cpu]>=0.5",
+    "jax[cpu]>=0.12.0",
     "numpy>=2.3",
     "scipy>=1.15",
     "pandas>=2.3",
@@ -51,6 +51,7 @@ test = [
     "pytest-cov==7.1.0",
     "pytest-mock==3.17.0",
     "pytest-runner",
+    "pytest-xdist",
     "pytest==9.2.0",
     "pytest-github-actions-annotate-failures",
     "shellcheck-py==0.11.0.1"
@@ -133,8 +134,6 @@ exclude = [
     "**/node_modules",
     "**/__pycache__",
 ]
-venv = "env37"
-
 reportMissingImports = true
 reportMissingTypeStubs = false
 
