@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -7,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>discovery.solar &#8212; Discovery 0.5 documentation</title>
+    <title>discovery.solar &#8212; Discovery 0.6.0 documentation</title>
   
   
   
@@ -26,26 +25,29 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=a95f357e85573c9b56d5"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../_static/documentation_options.js?v=db78e746"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/documentation_options.js?v=8fa8b3e9"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/discovery/solar';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -95,7 +97,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -115,7 +117,7 @@
   
   
   
-    <p class="title logo__title">Discovery 0.5 documentation</p>
+    <p class="title logo__title">Discovery 0.6.0 documentation</p>
   
 </a></div>
     
@@ -172,6 +174,13 @@
                 <ul id="pst-nav-more-links" class="dropdown-menu">
                     
 <li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../tutorials/params_example.html">
+    Fast likelihood evaluation with Params
+  </a>
+</li>
+
+
+<li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="../../tutorials/optimal_statistic.html">
     Optimal Statistic
   </a>
@@ -188,6 +197,13 @@
 <li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="../../components/noise_signals.html">
     Noise and Signal Components
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../components/chromatic_noise.html">
+    Chromatic noise analyses
   </a>
 </li>
 
@@ -254,7 +270,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -265,15 +281,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -284,7 +300,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -305,7 +321,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -357,6 +373,13 @@
 
 
 <li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../tutorials/params_example.html">
+    Fast likelihood evaluation with Params
+  </a>
+</li>
+
+
+<li class="nav-item ">
   <a class="nav-link nav-internal" href="../../tutorials/optimal_statistic.html">
     Optimal Statistic
   </a>
@@ -373,6 +396,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../components/noise_signals.html">
     Noise and Signal Components
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../components/chromatic_noise.html">
+    Chromatic noise analyses
   </a>
 </li>
 
@@ -438,15 +468,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -486,7 +516,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -511,26 +541,16 @@
                   
   <h1>Source code for discovery.solar</h1><div class="highlight"><pre>
 <span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">functools</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">jax.numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">jnp</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">interpolate</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">const</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">matrix</span>
 
 <span class="n">AU_light_sec</span> <span class="o">=</span> <span class="n">const</span><span class="o">.</span><span class="n">AU</span> <span class="o">/</span> <span class="n">const</span><span class="o">.</span><span class="n">c</span>  <span class="c1"># 1 AU in light seconds</span>
 <span class="n">AU_pc</span> <span class="o">=</span> <span class="n">const</span><span class="o">.</span><span class="n">AU</span> <span class="o">/</span> <span class="n">const</span><span class="o">.</span><span class="n">pc</span>        <span class="c1"># 1 AU in parsecs (for DM normalization)</span>
-
-<div class="viewcode-block" id="make_solardmfourierbasis">
-<a class="viewcode-back" href="../../api/solar.html#discovery.solar.make_solardmfourierbasis">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">make_solardmfourierbasis</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span> <span class="n">components</span><span class="p">,</span> <span class="n">T</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    for a fourier basis for the solar wind gp. this assumes</span>
-<span class="sd">    that you include a deterministic solar wind delay, which samples</span>
-<span class="sd">    n_earth, and here these are stochastic fluctuations on top of that. </span>
-<span class="sd">    """</span>
-    <span class="n">f</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">fmat</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">fourierbasis</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span> <span class="n">components</span><span class="p">,</span> <span class="n">T</span><span class="p">)</span>
-    <span class="n">shape</span> <span class="o">=</span> <span class="n">ds</span><span class="o">.</span><span class="n">make_solardm</span><span class="p">(</span><span class="n">psr</span><span class="p">)</span>
-    <span class="k">return</span> <span class="n">f</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">fmat</span> <span class="o">*</span> <span class="n">shape</span><span class="p">(</span><span class="mf">1.</span><span class="p">)[:,</span> <span class="kc">None</span><span class="p">]</span></div>
-
 
 <div class="viewcode-block" id="theta_impact">
 <a class="viewcode-back" href="../../api/solar.html#discovery.solar.theta_impact">[docs]</a>
@@ -568,31 +588,218 @@
     <span class="k">return</span> <span class="n">solardm</span></div>
 
 
-
-<div class="viewcode-block" id="chromaticdelay">
-<a class="viewcode-back" href="../../api/solar.html#discovery.solar.chromaticdelay">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">chromaticdelay</span><span class="p">(</span><span class="n">toas</span><span class="p">,</span> <span class="n">freqs</span><span class="p">,</span> <span class="n">t0</span><span class="p">,</span> <span class="n">log10_Amp</span><span class="p">,</span> <span class="n">log10_tau</span><span class="p">,</span> <span class="n">idx</span><span class="p">):</span>
-    <span class="n">toadays</span><span class="p">,</span> <span class="n">invnormfreqs</span> <span class="o">=</span> <span class="n">toas</span> <span class="o">/</span> <span class="n">const</span><span class="o">.</span><span class="n">day</span><span class="p">,</span> <span class="mf">1400.0</span> <span class="o">/</span> <span class="n">freqs</span>
-    <span class="n">dt</span> <span class="o">=</span> <span class="n">toadays</span> <span class="o">-</span> <span class="n">t0</span>
-
-    <span class="k">return</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnp</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">dt</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span> <span class="o">*</span> <span class="p">(</span><span class="mi">10</span><span class="o">**</span><span class="n">log10_Amp</span><span class="p">)</span> <span class="o">*</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnp</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">dt</span> <span class="o">/</span> <span class="p">(</span><span class="mi">10</span><span class="o">**</span><span class="n">log10_tau</span><span class="p">))</span> <span class="o">*</span> <span class="n">invnormfreqs</span><span class="o">**</span><span class="n">idx</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span></div>
+<span class="k">def</span><span class="w"> </span><span class="nf">_dm_solar_close</span><span class="p">(</span><span class="n">n_earth</span><span class="p">,</span> <span class="n">r_earth</span><span class="p">):</span>
+     <span class="k">return</span> <span class="p">(</span><span class="n">n_earth</span> <span class="o">*</span> <span class="n">AU_light_sec</span> <span class="o">*</span> <span class="n">AU_pc</span> <span class="o">/</span> <span class="n">r_earth</span><span class="p">)</span>
 
 
-<div class="viewcode-block" id="make_chromaticdelay">
-<a class="viewcode-back" href="../../api/solar.html#discovery.solar.make_chromaticdelay">[docs]</a>
-<span class="k">def</span><span class="w"> </span><span class="nf">make_chromaticdelay</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span> <span class="n">idx</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""From enterprise_extensions: pre-calculate chromatic exponential-dip delay."""</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_dm_solar</span><span class="p">(</span><span class="n">n_earth</span><span class="p">,</span> <span class="n">theta</span><span class="p">,</span> <span class="n">r_earth</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">((</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">-</span> <span class="n">theta</span><span class="p">)</span> <span class="o">*</span>
+            <span class="p">(</span><span class="n">n_earth</span> <span class="o">*</span> <span class="n">AU_light_sec</span> <span class="o">*</span> <span class="n">AU_pc</span>
+            <span class="o">/</span> <span class="p">(</span><span class="n">r_earth</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">))))</span>
 
-    <span class="n">toadays</span><span class="p">,</span> <span class="n">invnormfreqs</span> <span class="o">=</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnparray</span><span class="p">(</span><span class="n">psr</span><span class="o">.</span><span class="n">toas</span> <span class="o">/</span> <span class="n">const</span><span class="o">.</span><span class="n">day</span><span class="p">),</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnparray</span><span class="p">(</span><span class="mf">1400.0</span> <span class="o">/</span> <span class="n">psr</span><span class="o">.</span><span class="n">freqs</span><span class="p">)</span>
+<div class="viewcode-block" id="dm_solar">
+<a class="viewcode-back" href="../../api/solar.html#discovery.solar.dm_solar">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">dm_solar</span><span class="p">(</span><span class="n">n_earth</span><span class="p">,</span> <span class="n">theta</span><span class="p">,</span> <span class="n">r_earth</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Calculate dispersion measure from a 1/r^2 solar wind density model.</span>
 
-    <span class="k">def</span><span class="w"> </span><span class="nf">decay</span><span class="p">(</span><span class="n">t0</span><span class="p">,</span> <span class="n">log10_Amp</span><span class="p">,</span> <span class="n">log10_tau</span><span class="p">,</span> <span class="n">idx</span><span class="p">):</span>
-        <span class="n">dt</span> <span class="o">=</span> <span class="n">toadays</span> <span class="o">-</span> <span class="n">t0</span>
-        <span class="k">return</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnp</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">dt</span> <span class="o">&gt;</span> <span class="mf">0.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span> <span class="o">*</span> <span class="p">(</span><span class="mi">10</span><span class="o">**</span><span class="n">log10_Amp</span><span class="p">)</span> <span class="o">*</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnp</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">dt</span> <span class="o">/</span> <span class="p">(</span><span class="mi">10</span><span class="o">**</span><span class="n">log10_tau</span><span class="p">))</span> <span class="o">*</span> <span class="n">invnormfreqs</span><span class="o">**</span><span class="n">idx</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+<span class="sd">    This function computes the integrated column density of free electrons</span>
+<span class="sd">    along the line of sight through the solar wind, assuming a spherically</span>
+<span class="sd">    symmetric 1/r^2 density profile. The calculation uses different approximations</span>
+<span class="sd">    depending on the solar elongation angle to avoid numerical issues.</span>
 
-    <span class="k">if</span> <span class="n">idx</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="n">decay</span> <span class="o">=</span> <span class="n">functools</span><span class="o">.</span><span class="n">partial</span><span class="p">(</span><span class="n">decay</span><span class="p">,</span> <span class="n">idx</span><span class="o">=</span><span class="n">idx</span><span class="p">)</span>
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    n_earth : float or ndarray</span>
+<span class="sd">        Solar wind proton/electron density at Earth's orbit (cm^-3).</span>
+<span class="sd">    theta : float or ndarray</span>
+<span class="sd">        Solar elongation angle between the Sun and the line of sight to the</span>
+<span class="sd">        pulsar (radians). theta = 0 corresponds to the Sun directly in the</span>
+<span class="sd">        line of sight, theta = pi/2 is at right angles.</span>
+<span class="sd">    r_earth : float or ndarray</span>
+<span class="sd">        Distance from Earth to Sun (light seconds).</span>
 
-    <span class="k">return</span> <span class="n">decay</span></div>
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    float or ndarray</span>
+<span class="sd">        Dispersion measure contribution from solar wind (pc cm^-3).</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    For small elongation angles (pi - theta &lt; 1e-5), the function uses a</span>
+<span class="sd">    close approach approximation to avoid numerical instabilities. Otherwise,</span>
+<span class="sd">    it uses the full integral formula from the 1/r^2 density model.</span>
+
+<span class="sd">    References</span>
+<span class="sd">    ----------</span>
+<span class="sd">    .. [1] You, X. P., Hobbs, G., Coles, W. A., et al. 2007, MNRAS, 378, 493</span>
+<span class="sd">           "Dispersion measure variations and their effect on precision pulsar timing"</span>
+<span class="sd">           https://doi.org/10.1111/j.1365-2966.2007.11617.x</span>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">matrix</span><span class="o">.</span><span class="n">jnp</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">-</span> <span class="n">theta</span> <span class="o">&gt;=</span> <span class="mf">1e-5</span><span class="p">,</span>
+                    <span class="n">_dm_solar</span><span class="p">(</span><span class="n">n_earth</span><span class="p">,</span> <span class="n">theta</span><span class="p">,</span> <span class="n">r_earth</span><span class="p">),</span>
+                    <span class="n">_dm_solar_close</span><span class="p">(</span><span class="n">n_earth</span><span class="p">,</span> <span class="n">r_earth</span><span class="p">))</span></div>
+
+
+<div class="viewcode-block" id="fourierbasis_solar_dm">
+<a class="viewcode-back" href="../../api/solar.html#discovery.solar.fourierbasis_solar_dm">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">fourierbasis_solar_dm</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span>
+                        <span class="n">components</span><span class="p">,</span>
+                        <span class="n">T</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Construct a Fourier design matrix for solar wind dispersion measure variations.</span>
+
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    psr : :class:`pulsar.Pulsar`</span>
+<span class="sd">        Discovery Pulsar object containing TOAs, frequencies, and solar system</span>
+<span class="sd">        ephemeris information.</span>
+<span class="sd">    components : int or array-like</span>
+<span class="sd">        Number of Fourier components to include in the model, or an array of</span>
+<span class="sd">        explicit Fourier modes (frequencies in Hz) to use for the basis.</span>
+<span class="sd">    T : float, optional</span>
+<span class="sd">        Total timespan of the data in seconds. If None, will be computed from</span>
+<span class="sd">        the pulsar's TOAs.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    f : ndarray</span>
+<span class="sd">        Sampling frequencies for the Fourier components (Hz).</span>
+<span class="sd">    df : float</span>
+<span class="sd">        Frequency spacing between components (Hz).</span>
+<span class="sd">    F : ndarray</span>
+<span class="sd">        Solar wind DM-variation Fourier design matrix with shape (n_toas, 2*components),</span>
+<span class="sd">        where each TOA is weighted by the frequency-dependent solar wind DM delays.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    This function is adapted from enterprise_extensions. The design matrix is</span>
+<span class="sd">    constructed by first obtaining a standard Fourier basis, then scaling each</span>
+<span class="sd">    TOA by the solar wind DM signature computed from the 1/r^2 solar wind density</span>
+<span class="sd">    model.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    Create a Gaussian process model for solar wind DM variations using a powerlaw prior:</span>
+
+<span class="sd">    &gt;&gt;&gt; from discovery import solar, signals</span>
+<span class="sd">    &gt;&gt;&gt; # Create a solar wind DM GP with 30 Fourier components</span>
+<span class="sd">    &gt;&gt;&gt; gp = signals.makegp_fourier(</span>
+<span class="sd">    ...     psr,</span>
+<span class="sd">    ...     signals.powerlaw,</span>
+<span class="sd">    ...     components=30,</span>
+<span class="sd">    ...     fourierbasis=solar.fourierbasis_solar_dm,</span>
+<span class="sd">    ...     name='solar_wind_dm'</span>
+<span class="sd">    ... )</span>
+<span class="sd">    """</span>
+
+    <span class="c1"># Lazy import to avoid circular dependency</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">.signals</span><span class="w"> </span><span class="kn">import</span> <span class="n">fourierbasis</span>
+
+    <span class="c1"># get base Fourier design matrix and frequencies</span>
+    <span class="n">f</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">fmat</span> <span class="o">=</span> <span class="n">fourierbasis</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span> <span class="n">components</span><span class="p">,</span> <span class="n">T</span><span class="o">=</span><span class="n">T</span><span class="p">)</span>
+    <span class="n">theta</span><span class="p">,</span> <span class="n">R_earth</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">theta_impact</span><span class="p">(</span><span class="n">psr</span><span class="p">)</span>
+    <span class="n">dm_sol_wind</span> <span class="o">=</span> <span class="n">dm_solar</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">theta</span><span class="p">,</span> <span class="n">R_earth</span><span class="p">)</span>
+    <span class="n">dt_DM</span> <span class="o">=</span> <span class="n">dm_sol_wind</span> <span class="o">*</span> <span class="mf">4.148808e3</span> <span class="o">/</span> <span class="p">(</span><span class="n">psr</span><span class="o">.</span><span class="n">freqs</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">f</span><span class="p">,</span> <span class="n">df</span><span class="p">,</span> <span class="n">fmat</span> <span class="o">*</span> <span class="n">dt_DM</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">]</span></div>
+
+
+<div class="viewcode-block" id="makegp_timedomain_solar_dm">
+<a class="viewcode-back" href="../../api/solar.html#discovery.solar.makegp_timedomain_solar_dm">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">makegp_timedomain_solar_dm</span><span class="p">(</span><span class="n">psr</span><span class="p">,</span> <span class="n">covariance</span><span class="p">,</span> <span class="n">dt</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">Umat</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">nodes</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">common</span><span class="o">=</span><span class="p">[],</span> <span class="n">name</span><span class="o">=</span><span class="s1">'timedomain_sw_gp'</span><span class="p">,</span> <span class="n">noisedict</span><span class="o">=</span><span class="p">{}):</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Construct a time-domain Gaussian process for solar wind dispersion measure variations.</span>
+
+<span class="sd">    This function builds a GP model for solar wind-induced DM variations by combining</span>
+<span class="sd">    a covariance function in the time domain with a model for the solar wind geometry.</span>
+<span class="sd">    The TOAs are quantized into time bins, and the GP is constructed using the time separations</span>
+<span class="sd">    between bins weighted by the solar wind DM signature.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    psr : :class:`pulsar.Pulsar`</span>
+<span class="sd">        Discovery Pulsar object containing TOAs, frequencies, and solar system</span>
+<span class="sd">        ephemeris information.</span>
+<span class="sd">    covariance : callable</span>
+<span class="sd">        Function that returns the time domain autocorrelation for a given</span>
+<span class="sd">        separation (tau). Must have signature `covariance(tau, *params)` where</span>
+<span class="sd">        tau is the time separation array.</span>
+<span class="sd">    dt : float, optional</span>
+<span class="sd">        Time bin width in seconds for quantizing TOAs. Default is 1.0.</span>
+<span class="sd">    Umat : ndarray, optional</span>
+<span class="sd">        Design matrix mapping the low-rank GP to the TOA residuals. If None,</span>
+<span class="sd">        it will be constructed by quantizing the TOAs and weighting by the solar wind DM signature.</span>
+<span class="sd">        Default is None.</span>
+<span class="sd">    nodes : ndarray, optional</span>
+<span class="sd">        Time in seconds of each column of ``Umat``. The GP covariance is evaluated</span>
+<span class="sd">        at the separations between nodes. Required if ``Umat`` is given. If</span>
+<span class="sd">        ``Umat`` is None, each node is the mean TOA of its bin, weighted by the</span>
+<span class="sd">        solar wind DM signature. Default is None.</span>
+<span class="sd">    common : list, optional</span>
+<span class="sd">        List of parameter names that should be treated as common (shared) across</span>
+<span class="sd">        pulsars rather than pulsar-specific. Default is [].</span>
+<span class="sd">    name : str, optional</span>
+<span class="sd">        Base name for the GP parameters. Used as prefix for parameter naming.</span>
+<span class="sd">        Default is 'timedomain_sw_gp'.</span>
+<span class="sd">    noisedict : dict, optional</span>
+<span class="sd">        If it supplies values for all of the GP's hyperparameters (fixed-point</span>
+<span class="sd">        analysis), the covariance is evaluated once and a :class:`matrix.ConstantGP`</span>
+<span class="sd">        is returned so its contribution to the covariance is cached rather than</span>
+<span class="sd">        sampled; otherwise a :class:`matrix.VariableGP` is returned. Default is {}.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    :class:`matrix.VariableGP` or :class:`matrix.ConstantGP`</span>
+<span class="sd">        A GP object containing the noise covariance matrix (as a NoiseMatrix2D_var,</span>
+<span class="sd">        or NoiseMatrix2D_novar when the hyperparameters are fixed via noisedict) and</span>
+<span class="sd">        the design matrix (Umat) that maps the GP to the TOA residuals via solar wind</span>
+<span class="sd">        DM delays. See :class:`matrix.VariableGP` / :class:`matrix.ConstantGP`.</span>
+
+<span class="sd">    Notes</span>
+<span class="sd">    -----</span>
+<span class="sd">    The design matrix Umat maps the low-rank GP (evaluated at quantized TOAs)</span>
+<span class="sd">    to the full TOA residuals, scaled by the frequency-dependent solar wind</span>
+<span class="sd">    DM signature.</span>
+<span class="sd">    """</span>
+    <span class="c1"># Lazy import to avoid circular dependency</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">.signals</span><span class="w"> </span><span class="kn">import</span> <span class="n">quantize</span>
+
+    <span class="n">argspec</span> <span class="o">=</span> <span class="n">inspect</span><span class="o">.</span><span class="n">getfullargspec</span><span class="p">(</span><span class="n">covariance</span><span class="p">)</span>
+    <span class="n">argmap</span> <span class="o">=</span> <span class="p">[(</span><span class="n">arg</span> <span class="k">if</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">common</span> <span class="k">else</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">_</span><span class="si">{</span><span class="n">arg</span><span class="si">}</span><span class="s1">'</span> <span class="k">if</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">_</span><span class="si">{</span><span class="n">arg</span><span class="si">}</span><span class="s1">'</span> <span class="ow">in</span> <span class="n">common</span> <span class="k">else</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">psr</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">_</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">_</span><span class="si">{</span><span class="n">arg</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+              <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">argspec</span><span class="o">.</span><span class="n">args</span> <span class="k">if</span> <span class="n">arg</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">[</span><span class="s1">'tau'</span><span class="p">]]</span>
+
+    <span class="c1"># get solar wind ingredients</span>
+    <span class="n">theta</span><span class="p">,</span> <span class="n">R_earth</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">theta_impact</span><span class="p">(</span><span class="n">psr</span><span class="p">)</span>
+    <span class="n">dm_sol_wind</span> <span class="o">=</span> <span class="n">dm_solar</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">theta</span><span class="p">,</span> <span class="n">R_earth</span><span class="p">)</span>
+    <span class="n">dt_DM</span> <span class="o">=</span> <span class="n">dm_sol_wind</span> <span class="o">*</span> <span class="mf">4.148808e3</span> <span class="o">/</span> <span class="p">(</span><span class="n">psr</span><span class="o">.</span><span class="n">freqs</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">Umat</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">bins</span> <span class="o">=</span> <span class="n">quantize</span><span class="p">(</span><span class="n">psr</span><span class="o">.</span><span class="n">toas</span><span class="p">,</span> <span class="n">dt</span><span class="p">)</span>
+        <span class="n">Umat</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">vstack</span><span class="p">([</span><span class="n">bins</span> <span class="o">==</span> <span class="n">i</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">bins</span><span class="o">.</span><span class="n">max</span><span class="p">()</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)])</span><span class="o">.</span><span class="n">T</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s1">'d'</span><span class="p">)</span>
+        <span class="n">Umat</span> <span class="o">=</span> <span class="n">Umat</span> <span class="o">*</span> <span class="n">dt_DM</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">]</span>
+        <span class="n">nodes</span> <span class="o">=</span> <span class="n">psr</span><span class="o">.</span><span class="n">toas</span> <span class="o">@</span> <span class="n">Umat</span> <span class="o">/</span> <span class="n">Umat</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">Umat</span> <span class="o">=</span> <span class="n">Umat</span> <span class="o">*</span> <span class="n">dt_DM</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">]</span>
+        <span class="k">assert</span> <span class="n">nodes</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">"If Umat is provided, nodes must also be provided."</span>
+    
+
+    <span class="n">get_tmat</span> <span class="o">=</span> <span class="n">covariance</span>
+    <span class="n">tau</span> <span class="o">=</span> <span class="n">jnp</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">nodes</span><span class="p">[:,</span> <span class="n">jnp</span><span class="o">.</span><span class="n">newaxis</span><span class="p">]</span> <span class="o">-</span> <span class="n">nodes</span><span class="p">[</span><span class="n">jnp</span><span class="o">.</span><span class="n">newaxis</span><span class="p">,</span> <span class="p">:])</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">getphi</span><span class="p">(</span><span class="n">params</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">get_tmat</span><span class="p">(</span><span class="n">tau</span><span class="p">,</span> <span class="o">*</span><span class="p">[</span><span class="n">params</span><span class="p">[</span><span class="n">arg</span><span class="p">]</span> <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">argmap</span><span class="p">])</span>
+    <span class="n">getphi</span><span class="o">.</span><span class="n">params</span> <span class="o">=</span> <span class="n">argmap</span>
+
+    <span class="c1"># fixed noise parameter analysis: if all hyperparameters are supplied in noisedict,</span>
+    <span class="c1"># evaluate the covariance once and return a cached ConstantGP.</span>
+    <span class="k">if</span> <span class="n">noisedict</span> <span class="ow">and</span> <span class="nb">all</span><span class="p">(</span><span class="n">par</span> <span class="ow">in</span> <span class="n">noisedict</span> <span class="k">for</span> <span class="n">par</span> <span class="ow">in</span> <span class="n">argmap</span><span class="p">):</span>
+        <span class="n">gp</span> <span class="o">=</span> <span class="n">matrix</span><span class="o">.</span><span class="n">ConstantGP</span><span class="p">(</span><span class="n">matrix</span><span class="o">.</span><span class="n">NoiseMatrix2D_novar</span><span class="p">(</span><span class="n">getphi</span><span class="p">(</span><span class="n">noisedict</span><span class="p">)),</span> <span class="n">Umat</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">gp</span> <span class="o">=</span> <span class="n">matrix</span><span class="o">.</span><span class="n">VariableGP</span><span class="p">(</span><span class="n">matrix</span><span class="o">.</span><span class="n">NoiseMatrix2D_var</span><span class="p">(</span><span class="n">getphi</span><span class="p">),</span> <span class="n">Umat</span><span class="p">)</span>
+    <span class="n">gp</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="p">{</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">psr</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1">_</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">_coefficients(</span><span class="si">{</span><span class="n">Umat</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s1">)'</span><span class="p">:</span> <span class="nb">slice</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">Umat</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">])}</span>
+    <span class="k">return</span> <span class="n">gp</span></div>
 
 </pre></div>
 
@@ -623,8 +830,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -644,8 +851,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.1.3.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -658,7 +864,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.19.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>

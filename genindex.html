@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -7,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Index &#8212; Discovery 0.5 documentation</title>
+    <title>Index &#8212; Discovery 0.6.0 documentation</title>
   
   
   
@@ -26,26 +25,29 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/plot_directive.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx_autodoc_typehints.css?v=057ac668" />
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="_static/scripts/fontawesome.js?digest=a95f357e85573c9b56d5"></script>
+  <script defer src="_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5" />
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="_static/documentation_options.js?v=db78e746"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/documentation_options.js?v=8fa8b3e9"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="#" />
     <link rel="search" title="Search" href="search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
   
@@ -95,7 +97,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -115,7 +117,7 @@
   
   
   
-    <p class="title logo__title">Discovery 0.5 documentation</p>
+    <p class="title logo__title">Discovery 0.6.0 documentation</p>
   
 </a></div>
     
@@ -172,6 +174,13 @@
                 <ul id="pst-nav-more-links" class="dropdown-menu">
                     
 <li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="tutorials/params_example.html">
+    Fast likelihood evaluation with Params
+  </a>
+</li>
+
+
+<li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="tutorials/optimal_statistic.html">
     Optimal Statistic
   </a>
@@ -188,6 +197,13 @@
 <li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="components/noise_signals.html">
     Noise and Signal Components
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="components/chromatic_noise.html">
+    Chromatic noise analyses
   </a>
 </li>
 
@@ -254,7 +270,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -265,15 +281,15 @@
         <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -284,7 +300,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -305,7 +321,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -357,6 +373,13 @@
 
 
 <li class="nav-item ">
+  <a class="nav-link nav-internal" href="tutorials/params_example.html">
+    Fast likelihood evaluation with Params
+  </a>
+</li>
+
+
+<li class="nav-item ">
   <a class="nav-link nav-internal" href="tutorials/optimal_statistic.html">
     Optimal Statistic
   </a>
@@ -373,6 +396,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="components/noise_signals.html">
     Noise and Signal Components
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="components/chromatic_noise.html">
+    Chromatic noise analyses
   </a>
 </li>
 
@@ -438,15 +468,15 @@
           <div class="navbar-item">
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -500,6 +530,7 @@
  | <a href="#L"><strong>L</strong></a>
  | <a href="#M"><strong>M</strong></a>
  | <a href="#N"><strong>N</strong></a>
+ | <a href="#O"><strong>O</strong></a>
  | <a href="#P"><strong>P</strong></a>
  | <a href="#Q"><strong>Q</strong></a>
  | <a href="#R"><strong>R</strong></a>
@@ -536,7 +567,15 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/likelihood.html#discovery.likelihood.ArrayLikelihood.cglogL">cglogL() (discovery.likelihood.ArrayLikelihood method)</a>
 </li>
-      <li><a href="api/solar.html#discovery.solar.chromaticdelay">chromaticdelay() (in module discovery.solar)</a>
+      <li><a href="api/signals.html#discovery.signals.chrom_poly_basis">chrom_poly_basis() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/deterministic.html#discovery.deterministic.chromatic_annual">chromatic_annual() (in module discovery.deterministic)</a>
+</li>
+      <li><a href="api/deterministic.html#discovery.deterministic.chromatic_exponential">chromatic_exponential() (in module discovery.deterministic)</a>
+</li>
+      <li><a href="api/deterministic.html#discovery.deterministic.chromatic_gaussian">chromatic_gaussian() (in module discovery.deterministic)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.chromatic_quad_basis">chromatic_quad_basis() (in module discovery.signals)</a>
 </li>
       <li><a href="api/likelihood.html#discovery.likelihood.ArrayLikelihood.clogL">clogL (discovery.likelihood.ArrayLikelihood property)</a>
 
@@ -548,12 +587,12 @@
 </li>
       <li><a href="api/matrix.html#discovery.matrix.CompoundDelay">CompoundDelay() (in module discovery.matrix)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/matrix.html#discovery.matrix.CompoundGlobalGP">CompoundGlobalGP() (in module discovery.matrix)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.CompoundGP">CompoundGP() (in module discovery.matrix)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/likelihood.html#discovery.likelihood.GlobalLikelihood.conditional">conditional (discovery.likelihood.GlobalLikelihood property)</a>
 
       <ul>
@@ -571,6 +610,8 @@
       <li><a href="api/deterministic.html#discovery.deterministic.cos2comp">cos2comp() (in module discovery.deterministic)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.cov2cov">cov2cov() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.custom_blocked_interpolation_basis">custom_blocked_interpolation_basis() (in module discovery.signals)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -638,11 +679,11 @@
         <li><a href="api/solar.html#module-discovery.solar">module</a>
 </li>
       </ul></li>
+      <li><a href="api/solar.html#discovery.solar.dm_solar">dm_solar() (in module discovery.solar)</a>
+</li>
       <li><a href="api/signals.html#discovery.signals.dmfourierbasis">dmfourierbasis() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.dmfourierbasis_alpha">dmfourierbasis_alpha() (in module discovery.signals)</a>
-</li>
-      <li><a href="api/signals.html#discovery.signals.dmfourierbasis_solar">dmfourierbasis_solar() (in module discovery.signals)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -660,8 +701,14 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/signals.html#discovery.signals.fourierbasis">fourierbasis() (in module discovery.signals)</a>
 </li>
+      <li><a href="api/signals.html#discovery.signals.fourierbasis_chrom">fourierbasis_chrom() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.fourierbasis_dm">fourierbasis_dm() (in module discovery.signals)</a>
+</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/solar.html#discovery.solar.fourierbasis_solar_dm">fourierbasis_solar_dm() (in module discovery.solar)</a>
+</li>
       <li><a href="api/deterministic.html#discovery.deterministic.fpc_fast">fpc_fast() (in module discovery.deterministic)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.freespectrum">freespectrum() (in module discovery.signals)</a>
@@ -740,6 +787,20 @@
 <h2 id="L">L</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/signals.html#discovery.signals.linBinning">linBinning() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.linear_blocked_interpolation_basis">linear_blocked_interpolation_basis() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.log_fourierbasis">log_fourierbasis() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.log_fourierbasis_chrom">log_fourierbasis_chrom() (in module discovery.signals)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/signals.html#discovery.signals.log_fourierbasis_chrom_fixed">log_fourierbasis_chrom_fixed() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.log_fourierbasis_dm">log_fourierbasis_dm() (in module discovery.signals)</a>
+</li>
       <li><a href="api/likelihood.html#discovery.likelihood.ArrayLikelihood.logL">logL (discovery.likelihood.ArrayLikelihood property)</a>
 
       <ul>
@@ -754,13 +815,15 @@
 <h2 id="M">M</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="api/solar.html#discovery.solar.make_chromaticdelay">make_chromaticdelay() (in module discovery.solar)</a>
-</li>
       <li><a href="api/signals.html#discovery.signals.make_combined_crn">make_combined_crn() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.make_dmfourierbasis">make_dmfourierbasis() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.make_dmtimeinterpbasis">make_dmtimeinterpbasis() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.make_fourierbasis_chrom">make_fourierbasis_chrom() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.make_fourierbasis_dm">make_fourierbasis_dm() (in module discovery.signals)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix1D_var.make_inv">make_inv() (discovery.matrix.NoiseMatrix1D_var method)</a>
 
@@ -823,7 +886,11 @@
 </li>
       </ul></li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varNP.make_kernelsolve_simple">make_kernelsolve_simple() (discovery.matrix.WoodburyKernel_varNP method)</a>
+
+      <ul>
+        <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varP.make_kernelsolve_simple">(discovery.matrix.WoodburyKernel_varP method)</a>
 </li>
+      </ul></li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varN.make_kernelsolve_vary">make_kernelsolve_vary() (discovery.matrix.WoodburyKernel_varN method)</a>
 
       <ul>
@@ -868,8 +935,6 @@
       </ul></li>
       <li><a href="api/solar.html#discovery.solar.make_solardm">make_solardm() (in module discovery.solar)</a>
 </li>
-      <li><a href="api/solar.html#discovery.solar.make_solardmfourierbasis">make_solardmfourierbasis() (in module discovery.solar)</a>
-</li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrixSM_var.make_solve_12d">make_solve_12d() (discovery.matrix.NoiseMatrixSM_var method)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix1D_novar.make_solve_1d">make_solve_1d() (discovery.matrix.NoiseMatrix1D_novar method)</a>
@@ -892,8 +957,6 @@
         <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varNP.make_solve_1d">(discovery.matrix.WoodburyKernel_varNP method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varP.make_solve_1d_vary">make_solve_1d_vary() (discovery.matrix.WoodburyKernel_varP method)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix1D_novar.make_solve_2d">make_solve_2d() (discovery.matrix.NoiseMatrix1D_novar method)</a>
@@ -912,6 +975,8 @@
         <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varNP.make_solve_2d">(discovery.matrix.WoodburyKernel_varNP method)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varP.make_solve_2d_vary">make_solve_2d_vary() (discovery.matrix.WoodburyKernel_varP method)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix1D_novar.make_sqrt">make_sqrt() (discovery.matrix.NoiseMatrix1D_novar method)</a>
@@ -921,6 +986,10 @@
 </li>
       </ul></li>
       <li><a href="api/signals.html#discovery.signals.make_timeinterpbasis">make_timeinterpbasis() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.make_timeinterpbasis_chromatic">make_timeinterpbasis_chromatic() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.make_timeinterpbasis_dm">make_timeinterpbasis_dm() (in module discovery.signals)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.make_uind">make_uind() (in module discovery.matrix)</a>
 </li>
@@ -954,11 +1023,17 @@
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_avgcov">makegp_avgcov() (in module discovery.signals)</a>
 </li>
+      <li><a href="api/signals.html#discovery.signals.makegp_chrom_poly_svd">makegp_chrom_poly_svd() (in module discovery.signals)</a>
+</li>
       <li><a href="api/signals.html#discovery.signals.makegp_ecorr">makegp_ecorr() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_ecorr_simple">makegp_ecorr_simple() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_fftcov">makegp_fftcov() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.makegp_fftcov_chrom">makegp_fftcov_chrom() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.makegp_fftcov_dm">makegp_fftcov_dm() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_fourier">makegp_fourier() (in module discovery.signals)</a>
 </li>
@@ -972,7 +1047,13 @@
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_improper">makegp_improper() (in module discovery.signals)</a>
 </li>
+      <li><a href="api/signals.html#discovery.signals.makegp_improper_varF">makegp_improper_varF() (in module discovery.signals)</a>
+</li>
       <li><a href="api/signals.html#discovery.signals.makegp_intcov">makegp_intcov() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.makegp_timedomain_dm">makegp_timedomain_dm() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/solar.html#discovery.solar.makegp_timedomain_solar_dm">makegp_timedomain_solar_dm() (in module discovery.solar)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.makegp_timing">makegp_timing() (in module discovery.signals)</a>
 </li>
@@ -987,6 +1068,8 @@
       <li><a href="api/signals.html#discovery.signals.makenoise_measurement_simple">makenoise_measurement_simple() (in module discovery.signals)</a>
 </li>
       <li><a href="api/signals.html#discovery.signals.makepowerlaw_crn">makepowerlaw_crn() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.matern_kernel">matern_kernel() (in module discovery.signals)</a>
 </li>
       <li><a href="api/pulsar.html#discovery.pulsar.Pulsar.metadata">metadata (discovery.pulsar.Pulsar attribute)</a>
 </li>
@@ -1021,6 +1104,8 @@
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix">NoiseMatrix (class in discovery.matrix)</a>
 </li>
+      <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix12D_novar">NoiseMatrix12D_novar() (in module discovery.matrix)</a>
+</li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix12D_var">NoiseMatrix12D_var() (in module discovery.matrix)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrix1D_novar">NoiseMatrix1D_novar (class in discovery.matrix)</a>
@@ -1037,6 +1122,16 @@
 </li>
       <li><a href="api/matrix.html#discovery.matrix.NoiseMatrixSM_var">NoiseMatrixSM_var (class in discovery.matrix)</a>
 </li>
+      <li><a href="api/signals.html#discovery.signals.normalise_tm_basis">normalise_tm_basis() (in module discovery.signals)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="O">O</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/deterministic.html#discovery.deterministic.orthometric_shapiro">orthometric_shapiro() (in module discovery.deterministic)</a>
+</li>
   </ul></td>
 </tr></table>
 
@@ -1051,6 +1146,8 @@
 </li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/signals.html#discovery.signals.powerlaw_cutoff">powerlaw_cutoff() (in module discovery.signals)</a>
+</li>
       <li><a href="api/signals.html#discovery.signals.psd2cov">psd2cov() (in module discovery.signals)</a>
 </li>
       <li><a href="api/pulsar.html#discovery.pulsar.Pulsar">Pulsar (class in discovery.pulsar)</a>
@@ -1066,6 +1163,10 @@
       <li><a href="api/signals.html#discovery.signals.quantize">quantize() (in module discovery.signals)</a>
 </li>
   </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/signals.html#discovery.signals.quasi_periodic_kernel">quasi_periodic_kernel() (in module discovery.signals)</a>
+</li>
+  </ul></td>
 </tr></table>
 
 <h2 id="R">R</h2>
@@ -1078,6 +1179,8 @@
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="api/signals.html#discovery.signals.residuals">residuals() (in module discovery.signals)</a>
+</li>
+      <li><a href="api/signals.html#discovery.signals.ridge_kernel">ridge_kernel() (in module discovery.signals)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.rngkey">rngkey() (in module discovery.matrix)</a>
 </li>
@@ -1145,6 +1248,8 @@
         <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_novar.solve_2d">(discovery.matrix.WoodburyKernel_novar method)</a>
 </li>
       </ul></li>
+      <li><a href="api/signals.html#discovery.signals.square_exponential_kernel">square_exponential_kernel() (in module discovery.signals)</a>
+</li>
   </ul></td>
 </tr></table>
 
@@ -1211,14 +1316,16 @@
 <h2 id="W">W</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/likelihood.html#discovery.likelihood.PulsarLikelihood.white_noise_matrix">white_noise_matrix (discovery.likelihood.PulsarLikelihood property)</a>
+</li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel">WoodburyKernel() (in module discovery.matrix)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_novar">WoodburyKernel_novar (class in discovery.matrix)</a>
 </li>
-      <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varFP">WoodburyKernel_varFP (class in discovery.matrix)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varFP">WoodburyKernel_varFP (class in discovery.matrix)</a>
+</li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varN">WoodburyKernel_varN (class in discovery.matrix)</a>
 </li>
       <li><a href="api/matrix.html#discovery.matrix.WoodburyKernel_varNP">WoodburyKernel_varNP (class in discovery.matrix)</a>
@@ -1265,8 +1372,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1286,8 +1393,7 @@
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.1.3.
-    <br/>
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
   </p>
 </div>
       
@@ -1300,7 +1406,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.19.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>
